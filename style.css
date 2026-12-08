@@ -338,7 +338,7 @@ button.btn { border: 0; cursor: pointer; font-family: var(--sans); }
 .form__note { max-width: 400px; font-size: 14px; color: var(--muted); }
 .form__note a { color: var(--ink); border-bottom: 1px solid rgba(16,21,28,0.3); }
 .form__err { color: #c2410c; font-size: 14px; }
-.contact__cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; max-width: 980px; margin: 40px auto 0; text-align: left; }
+.contact__cards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; max-width: 980px; margin: 40px auto 0; text-align: left; }
 .contact__cards > div { display: grid; gap: 8px; align-content: start; padding: 22px; border-radius: 16px; background: #fff; border: 1px solid var(--line); }
 .contact__cards p:not(.mono) { color: var(--ink-2); font-size: 16px; }
 .contact__mail { font: 700 19px/1.25 var(--sans); overflow-wrap: anywhere; }
